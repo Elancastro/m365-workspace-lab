@@ -10,7 +10,7 @@ Forma parte de la puesta a punto del entorno corporativo en Workspace, que se hi
 
 1. **Superadministrador de emergencia** sin licencia de Workspace (Cloud Identity Free), en una unidad organizativa propia y protegido con llave de acceso y códigos de respaldo guardados fuera del ordenador. Ver [cuentas de emergencia](../identidad/cuenta-emergencia.md).
 2. **Verificación en dos pasos sin SMS ni llamada.** Se dejaron solo métodos más resistentes, porque los códigos por SMS o voz se pueden interceptar o desviar con un duplicado de SIM.
-3. **Correo de recuperación del administrador** cambiado a una cuenta personal que sí existe y se controla (el anterior apuntaba a una dirección que no existía).
+3. **Correo de recuperación del administrador** cambiado a una cuenta personal que se controla directamente.
 4. **Códigos de respaldo regenerados** y guardados de forma segura.
 
 ## Decisión documentada: riesgo aceptado
