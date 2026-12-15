@@ -22,7 +22,6 @@ Primer caso práctico de gestión de aplicaciones móviles: publicar una aplicac
 
 1. Crear y subir el **certificado push MDM de Apple**, imprescindible para inscribir dispositivos iOS/iPadOS (caduca cada año y hay que renovarlo).
 2. **Inscribir el iPhone** y comprobar que la aplicación aparece en el Portal de empresa.
-3. Añadir una directiva de cumplimiento para el dispositivo inscrito.
 
 ## Fuentes
 
