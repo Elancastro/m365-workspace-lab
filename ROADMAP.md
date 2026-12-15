@@ -33,6 +33,7 @@ Trabajo pendiente del laboratorio, tomado de la bitácora. Se actualiza según a
 - [ ] Associate Google Workspace Administrator.
 
 ## Hecho
+- [x] Commits firmados con clave SSH gestionada en 1Password.
 - [x] Auditoría inicial de Entra ID en dasolutionscorp.com.
 - [x] Cuenta de acceso de emergencia en dasolutionscorp.com (Microsoft 365 y Workspace).
 - [x] Coexistencia de correo Workspace + Exchange Online.
